@@ -10,7 +10,7 @@ export const COWORKINGS = [
   },
   {
     id: 'coworking-2', marker: 'К2', x: 355, y: 316,
-    photos: ['coworking-2-1.png'],
+    photos: ['coworking-2-11.png'],
     markerOffsetY: 28, // Разводим метки К2 и столовой №9 на экране.
     name: 'Образовательный центр VK (Институт №8)', where: 'Главный корпус',
     description: 'Коворкинг в стиле лофт с исторической кирпичной кладкой главного корпуса',
